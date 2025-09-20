@@ -1,0 +1,319 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+/* Reset & Base Styling */
+body{
+    margin: 0px;
+table, th, td {
+  border: 1px solid black;
+}
+}
+main{
+    margin-left: 20px;
+}
+p{
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(181, 211, 231); 
+  margin: 0;
+  padding: 0;
+}
+
+/* Circle Logo Image */
+.imglogo img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* Navbar container */
+.navbar{
+    background-color: rgb(58, 79, 138);
+}
+
+li, a, button {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    font-style: normal;
+    color: rgb(149, 197, 230);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Page Headings */
+h1 {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    color: rgb(33, 56, 119);
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Navbar Flex Layout */
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10%;
+}
+
+/* Centered navbar title + links below */
+.navcenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1; /* let it expand and fill blank space */
+}
+
+.navtitle {
+  font-family: "Varela Round", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 8px; 
+}
+
+/* Spread Links Evenly */
+.navlinks {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%; 
+}
+
+/* Hover Effect on Links */
+.navlinks li a {
+  transition: color 0.3s ease;
+}
+
+.navlinks li a:hover {
+  color: rgb(211, 238, 253);
+}
+
+/* Header Image Cropped */
+.header-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;    
+  object-position: 45% 70%;
+  display: block; 
+}
+
+/* Rounded Content Boxes */
+.definition {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Rounded Content Boxes */
+.background {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Centered Table */
+table {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-collapse: collapse; 
+}
+
+/* Slideshow Container with Shadow */
+.slideshow-container {
+  position: relative;
+  max-width: 600px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Slides Setup */
+.slides {
+  position: relative;
+}
+.slide {
+  display: none;
+  text-align: center;
+}
+.slide img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.caption {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 8px;
+  font-size: 16px;
+}
+
+/* Show active slide */
+#slide1:checked ~ .slides .slide:nth-child(1),
+#slide2:checked ~ .slides .slide:nth-child(2),
+#slide3:checked ~ .slides .slide:nth-child(3) {
+  display: block;
+  animation: fade 0.8s;
+}
+
+@keyframes fade {
+  from {opacity: 0.4;}
+  to {opacity: 1;}
+}
+
+.statlinks{
+  list-style: none;        
+  padding: 0;
+  margin: 0;
+  display: flex;          
+  gap: 20px;                
+  justify-content: center;
+}
+
+.statlinks li a{
+  text-decoration: underline;
+  font-style: italic;
+  color: rgb(33, 56, 119);
+}
+
+/* Rounded Content Boxes */
+.global-actions {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Rounded Content Boxes */
+.where-i-come-in {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Rounded Content Boxes */
+.call-to-action {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+/* Rounded Content Boxes */
+.bg-about-me {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+/* Rounded Content Boxes */
+.me-about-me {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+/* Rounded Content Boxes */
+.related-site {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+.bg-about-me {
+  border-radius: 25px;
+  background-color: rgb(97, 175, 142);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+.phtable {
+  align-items: center ;
+  text-align: center;  
+}
+
+/* Highlighted Recommended Link */
+.recommended {
+  text-decoration: underline;
+  font-style: italic;
+  color: rgb(33, 56, 119);               
+  border: 1px solid rgb(8, 31, 92);     
+  padding: 5px 10px;                  
+  border-radius: 6px;          
+}
+
+
+/* My Circullar Centered Image */
+.img-of-me {
+  border-radius: 50%;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  display: block;         
+  margin-left: auto;       
+  margin-right: auto;
+}
+
+/* Footer Background */
+.footercontent {
+  padding-top: 10px;
+  padding-left: 40px;
+  background-color: rgb(58, 79, 138);
+}
+
+/* Side by Side Position */
+.infoo {
+  float: left;
+  width: 45%;
+}
+
+.references {
+  float: right;
+  width: 45%;
+}
+
+/* Extend Background Color to Cover the Float Elements */
+.dot {
+  padding-top: 250px;
+}
+
+
+
